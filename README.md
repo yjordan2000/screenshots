@@ -52,6 +52,7 @@ Hola, soy **Yomar Jordan**, Analista de Sistemas y Asesora Analista de Datos con
 * **Tecnologías:** `Power BI` `SSIS` `SQL Server` `MySQL` `Oracle` `Visual Studio` `APIs`
 
 ![Flujo ETL y Tableros](./pbix-demo/INTRODUCCION.mp4)
+
 ---
 
 ## 📁 Estructura del Repositorio
