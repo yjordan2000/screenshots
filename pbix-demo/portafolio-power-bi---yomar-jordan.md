@@ -59,7 +59,6 @@ Hola, soy **Yomar Jordan**, Analista de Sistemas y Asesora Analista de Datos con
 ## 📁 Estructura del Repositorio
 
 ```text
-├── README.md
 └── pbix-demo/
     ├── ventas-aromcolor.png      # Captura del dashboard de ventas
     ├── ventas-inventarios.png    # Captura de ventas e inventarios
