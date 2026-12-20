@@ -25,7 +25,7 @@ Hola, soy **Yomar Jordan**, Analista de Sistemas y Asesora Analista de Datos con
   * Construcción de modelo semántico, paneles, informes, aplicaciones y conjuntos de datos en Power BI.
 * **Tecnologías:** `Power BI` `Power Query` `OData` `SQL Server 2014` `Microsoft 365` `Report Builder`
 
-![Dashboard Ventas Aromcolor](./pbix-demo/ventas-aromcolor.png) *(Nota: Reemplaza esta ruta con el nombre real de tu captura dentro de la carpeta `pbix-demo`.)*
+
 
 ---
 
@@ -38,7 +38,6 @@ Hola, soy **Yomar Jordan**, Analista de Sistemas y Asesora Analista de Datos con
   * Transformación de datos con Integration Services y Power Query para alimentar reportes interactivos en Power BI.
 * **Tecnologías:** `Power BI` `Power Query` `SQL Server` `SSIS` `MS Dynamics SL`
 
-![Dashboard Ventas e Inventarios](./pbix-demo/ventas-inventarios.png)
 
 ---
 
@@ -52,7 +51,7 @@ Hola, soy **Yomar Jordan**, Analista de Sistemas y Asesora Analista de Datos con
   * Mantenimiento de tableros en Power BI y soporte de integración vía APIs.
 * **Tecnologías:** `Power BI` `SSIS` `SQL Server` `MySQL` `Oracle` `Visual Studio` `APIs`
 
-![Flujo ETL y Tableros](./pbix-demo/etl-bi-overview.png)
+![Flujo ETL y Tableros](./pbix-demo/INTRODUCCION.mp4)
 
 ---
 
@@ -60,8 +59,9 @@ Hola, soy **Yomar Jordan**, Analista de Sistemas y Asesora Analista de Datos con
 
 ```text
 └── pbix-demo/
-    ├── ventas-aromcolor.png      # Captura del dashboard de ventas
-    ├── ventas-inventarios.png    # Captura de ventas e inventarios
+    ├── PORTAFOLIO01_Recortar01.mp4      # Captura del dashboard de ventas
+    ├── PORTAFOLIO01_Recortar02.mp4    # Captura de ventas e inventarios
+    ├── PORTAFOLIO01_Recortar03.mp4    # Captura de ventas e inventarios
     └── etl-bi-overview.png       # Diagrama o vista de flujo ETL / BI
 ```
 
